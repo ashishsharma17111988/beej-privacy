@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beej privacy policy</title>
+<style>
+  :root { color-scheme: light dark; --ink:#14261c; --soft:#4c5f53; --bg:#fbfcf9; --line:#d5ddd0; --accent:#1f5a3a; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e6eee8; --soft:#a9b9ae; --bg:#101a14; --line:#2a3a30; --accent:#7fd1a0; } }
+  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.65 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  main { max-width:42rem; margin:0 auto; padding:3rem 1.25rem 5rem; }
+  h1 { font-size:2rem; line-height:1.2; margin:0 0 .25rem; }
+  h2 { font-size:1.25rem; margin:2.25rem 0 .5rem; padding-top:1.25rem; border-top:1px solid var(--line); }
+  p, li { margin:.5rem 0; }
+  ul { padding-left:1.25rem; }
+  em { color:var(--soft); }
+  code { font:0.9em ui-monospace, Consolas, monospace; background:color-mix(in srgb, var(--accent) 10%, transparent); padding:.1em .35em; border-radius:4px; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<main>
+<h1>Beej privacy policy</h1>
+<p><em>Last updated: December 2026 (version 1.0.0)</em></p>
+<p><strong>Short version:</strong> Beej keeps your notes on your device, encrypted. It sends nothing to us or anyone else.</p>
+<h2>What Beej stores</h2>
+<ul>
+<li>Your notes (text, tags, pinned state, timestamps).</li>
+<li>Optionally, with each note, the page it came from: the site address and path, plus the page title. Anything after <code>?</code> or <code>#</code> is dropped. You can turn this off in Settings or per note.</li>
+<li>If you highlight text (or a link) on the page when you open or click into Beej, up to 400 characters of it, and the link, can be saved with the note, encrypted like the rest. You can drop it before saving.</li>
+<li>Your settings, and the panel's position and size.</li>
+</ul>
+<p>All notes are encrypted with AES-256-GCM before they are written. They are stored in this browser's local storage and never leave it.</p>
+<h2>What Beej does not do</h2>
+<ul>
+<li>No accounts, no servers, no analytics, no tracking, no ads.</li>
+<li>No network requests from the extension.</li>
+<li>No reading of pages in the background. The panel is added to a page only when you click the icon (or carried to other tabs, if you opt in to "Keep open across tabs").</li>
+</ul>
+<h2>Voice dictation</h2>
+<p>Dictation uses Chrome's built-in speech recognition. While it listens, <strong>Chrome sends your audio to Google's speech service</strong>. Beej asks before the first use and says so. This is Chrome's behavior, governed by Google's privacy policy, not data Beej receives. Typed notes are never sent. Don't dictate anything you wouldn't want Google to process.</p>
+<h2>Voice control (optional, off by default)</h2>
+<p>If you turn on voice control (the Voice control tab, Alt+Shift+H, or Settings):
+- Beej asks for access to all sites, so it can scroll and read the page you're on in any tab. It reads page text <strong>only when you give a command</strong> (for example "next", "read" or "note …"), on your device, and only to scroll, to read it aloud, or to attach the passage on screen to your note.
+- Listening uses Chrome's speech recognition, which <strong>sends your audio to Google</strong> while it listens, as with dictation. Beej asks first, shows when it is listening, and stops when you say "stop listening", press Stop, press × on the listening strip, or press Alt+Shift+H. It listens only in the tab you're looking at.
+- "search for …" and "visit …" open a new browser tab on the page you asked for (Google search, or the address you said). That is the browser loading a page at your request; Beej itself sends nothing, and it sends nothing about your notes or the page you were reading.
+- Reading aloud uses your browser's speech voices. Beej picks a voice that runs on your device when one is available.
+- Screenshots are saved straight to your Downloads folder. Beej doesn't keep a copy.
+- With <strong>Voice notes</strong> off, your voice never saves anything; it only controls the browser.
+- No command history is stored. While listening, a small strip on the page shows the last command (for example "next"); it never shows what a note says. The Beej icon in the toolbar shows a green "ON" whenever it is listening.</p>
+<h2>Passphrase and recovery key</h2>
+<p>If you add a passphrase, it never leaves your device. Beej cannot reset it. The recovery key shown once at setup is the only other way in. If you lose both, your notes cannot be recovered.</p>
+<h2>Permissions, and why</h2>
+<ul>
+<li><code>activeTab</code> and <code>scripting</code>: show the panel on the page you click the icon on.</li>
+<li><code>storage</code>: keep settings and the memory-only unlocked state.</li>
+<li><code>alarms</code>: lock the notes after the idle time you choose.</li>
+<li>Optional all-sites access: only if you choose "Keep open across tabs" or turn on voice control.</li>
+<li>Keyboard shortcuts (Alt+Shift+Down / Up) jump through the page you're on; pressing one gives Beej access to that tab only.</li>
+</ul>
+<h2>Your control</h2>
+<p>Export your notes anytime (Markdown or text). "Delete all notes" in Settings removes every note and key. Uninstalling the extension removes its data.</p>
+<h2>Changes and contact</h2>
+<p>If this changes (for example when optional sync arrives), the new policy will be published before it takes effect, and sync will be opt-in. Contact: <add your email here>.</p>
+</main>
+</body>
+</html>
